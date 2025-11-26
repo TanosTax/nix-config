@@ -1,0 +1,58 @@
+{ config, pkgs, inputs, ... }:
+{
+  home.username = "zatopik";
+  home.homeDirectory = "/home/zatopik";
+  home.stateVersion = "25.05";
+
+  # Пакеты пользователя
+  home.packages = with pkgs; [
+    # Терминал и утилиты
+    kitty
+    eza
+    bat
+    fzf
+    wget
+    git
+    
+    # Браузер
+    firefox
+    
+    # Рабочий стол
+    waybar
+    wl-clipboard
+    dunst
+    tofi
+    fastfetch
+    # Редакторы
+    vscode
+   # kate
+    micro
+    neovim
+    
+    # Разное
+    vesktop
+    rust-motd
+    
+    # Для Vesktop
+    libappindicator
+    libdbusmenu
+    
+    # Для диагностики
+    pciutils
+    nautilus
+  ];
+
+  # Настройки bash
+  programs.bash = {
+    enable = true;
+    shellAliases = {
+      ll = "eza -l";
+      la = "eza -la";
+      update = "sudo nixos-rebuild switch --flake ~/.config/nixos";
+      cfg = "micro ~/.config/nixos";
+    };
+  };
+
+  # Включить home-manager
+  programs.home-manager.enable = true;
+}
