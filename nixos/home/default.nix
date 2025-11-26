@@ -52,6 +52,11 @@
       cfg = "micro ~/.config/nixos";
     };
   };
+    programs.git = {
+    enable = true;
+    # Updated to use programs.git.settings in nixpkgs-unstable
+    };
+
 
   # Включить home-manager
   programs.home-manager.enable = true;
