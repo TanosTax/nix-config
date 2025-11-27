@@ -13,6 +13,13 @@
     fzf
     wget
     git
+    unzip
+    fish
+    inputs.matugen.packages.${system}.default
+    cava
+    pywal
+    pywalfox-native
+    imagemagick
     
     # Браузер
     firefox

@@ -8,20 +8,20 @@
         ],
         "position": "center",
         "sortByMostUsed": true,
-        "terminalCommand": "xterm -e",
+        "terminalCommand": "kitty -e",
         "useApp2Unit": false,
         "viewMode": "list"
     },
     "audio": {
-        "cavaFrameRate": 30,
-        "externalMixer": "pwvucontrol || pavucontrol",
+        "cavaFrameRate": 60,
+        "externalMixer": "pavucontrol",
         "mprisBlacklist": [
         ],
         "preferredPlayer": "",
         "visualizerQuality": "high",
         "visualizerType": "linear",
-        "volumeOverdrive": false,
-        "volumeStep": 5
+        "volumeOverdrive": true,
+        "volumeStep": 60
     },
     "bar": {
         "backgroundOpacity": 1,
@@ -143,10 +143,10 @@
         "generateTemplatesForPredefined": true,
         "manualSunrise": "06:30",
         "manualSunset": "18:30",
-        "matugenSchemeType": "scheme-fruit-salad",
+        "matugenSchemeType": "scheme-neutral",
         "predefinedScheme": "Tokyo Night",
         "schedulingMode": "off",
-        "useWallpaperColors": false
+        "useWallpaperColors": true
     },
     "controlCenter": {
         "cards": [
@@ -205,18 +205,18 @@
     },
     "dock": {
         "backgroundOpacity": 1,
-        "colorizeIcons": true,
-        "displayMode": "always_visible",
+        "colorizeIcons": false,
+        "displayMode": "auto_hide",
         "enabled": true,
-        "floatingRatio": 0.25,
+        "floatingRatio": 0.4,
         "monitors": [
             "HDMI-A-1"
         ],
         "onlySameOutput": true,
         "pinnedApps": [
         ],
-        "radiusRatio": 0.5,
-        "size": 0.8
+        "radiusRatio": 1,
+        "size": 1
     },
     "general": {
         "allowPanelsOnScreenWithoutBar": true,
@@ -231,7 +231,7 @@
         "lockOnSuspend": true,
         "radiusRatio": 1,
         "scaleRatio": 1,
-        "screenRadiusRatio": 1,
+        "screenRadiusRatio": 0.99,
         "shadowDirection": "bottom_right",
         "shadowOffsetX": 2,
         "shadowOffsetY": 3,
@@ -244,9 +244,9 @@
         "wallpaperChange": ""
     },
     "location": {
-        "analogClockInCalendar": false,
+        "analogClockInCalendar": true,
         "firstDayOfWeek": -1,
-        "name": "Москва, RU",
+        "name": "Moscow, RU",
         "showCalendarEvents": true,
         "showCalendarWeather": true,
         "showWeekNumberInCalendar": false,
@@ -286,6 +286,7 @@
         "enabled": true,
         "location": "top_right",
         "monitors": [
+            "HDMI-A-1"
         ],
         "overlayLayer": true,
         "showLockKeyNotifications": true
@@ -356,17 +357,17 @@
     },
     "templates": {
         "alacritty": false,
-        "cava": false,
+        "cava": true,
         "code": false,
-        "discord": false,
-        "enableUserTemplates": false,
+        "discord": true,
+        "enableUserTemplates": true,
         "foot": false,
         "fuzzel": false,
         "ghostty": false,
         "gtk": false,
         "kcolorscheme": false,
-        "kitty": false,
-        "pywalfox": false,
+        "kitty": true,
+        "pywalfox": true,
         "qt": false,
         "spicetify": false,
         "telegram": false,
@@ -375,9 +376,9 @@
         "wezterm": false
     },
     "ui": {
-        "fontDefault": "Inter Nerd Font",
+        "fontDefault": "Roboto Black",
         "fontDefaultScale": 1,
-        "fontFixed": "FreeMono",
+        "fontFixed": "JetBrainsMono Nerd Font Mono",
         "fontFixedScale": 1,
         "panelBackgroundOpacity": 1,
         "panelsAttachedToBar": true,

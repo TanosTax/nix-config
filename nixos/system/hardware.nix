@@ -30,6 +30,13 @@
 	inputs.noctalia.packages.${system}.default
 	inputs.quickshell.packages.${system}.default
     ];
+   fonts.packages = with pkgs; [
+    fira-code
+    jetbrains-mono
+    nerd-fonts.jetbrains-mono
+    d2coding
+    font-awesome
+  ];
 
   # Звук
   services.pipewire = {
