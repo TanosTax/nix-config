@@ -20,7 +20,11 @@
     pywal
     pywalfox-native
     imagemagick
-    
+    swww
+    mpvpaper
+    networkmanager
+    gpu-screen-recorder
+    brightnessctl
     # Браузер
     firefox
     
@@ -30,6 +34,9 @@
     dunst
     tofi
     fastfetch
+    pipes
+    bonsai
+    clock-rs
     # Редакторы
     vscode
    # kate
