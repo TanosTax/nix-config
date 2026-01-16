@@ -6,5 +6,6 @@
     ./network.nix
     ./services.nix
     ./users.nix
+    ./sddm-theme.nix
   ];
 }

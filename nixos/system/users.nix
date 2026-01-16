@@ -1,8 +1,8 @@
 { config, pkgs, ... }:
 {
-  users.users.zatopik = {
+  users.users.blur = {
     isNormalUser = true;
-    description = "zatopik";
+    description = "blur";
     extraGroups = [ "networkmanager" "wheel" "video" "audio" ];
   };
 }

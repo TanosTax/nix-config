@@ -29,12 +29,12 @@
       specialArgs = { inherit inputs; };
       modules = [
         ./hardware-configuration.nix
-        ./system
+        ./system/default.nix
         inputs.home-manager.nixosModules.home-manager
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
-          home-manager.users.zatopik = import ./home;
+          home-manager.users.blur = import ./home;
           home-manager.extraSpecialArgs = { inherit inputs; };
         }
         inputs.zapret-discord-youtube.nixosModules.default

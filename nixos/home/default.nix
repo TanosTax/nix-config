@@ -1,21 +1,23 @@
 { config, pkgs, inputs, ... }:
 {
-  home.username = "zatopik";
-  home.homeDirectory = "/home/zatopik";
-  home.stateVersion = "25.05";
+  home.username = "blur";
+  home.homeDirectory = "/home/blur";
+  home.stateVersion = "25.11";
 
   # Пакеты пользователя
   home.packages = with pkgs; [
     # Терминал и утилиты
-    kitty
+    noctalia-shell
+    cool-retro-term
     eza
+    kitty
     bat
     fzf
     wget
     git
     unzip
     fish
-    inputs.matugen.packages.${system}.default
+    inputs.matugen.packages.${pkgs.system}.default
     cava
     pywal
     pywalfox-native
@@ -56,18 +58,15 @@
     nautilus
   ];
 
-  # Настройки bash
-  programs.bash = {
-    enable = true;
-    shellAliases = {
-      ll = "eza -l";
-      la = "eza -la";
-      update = "sudo nixos-rebuild switch --flake ~/.config/nixos";
-      cfg = "micro ~/.config/nixos";
-    };
-  };
+    # git
     programs.git = {
     enable = true;
+    settings = {
+	user = {
+	   name = "TanosTax";
+	   email = "slarkrubick@gmail.com";
+	};
+    };
     # Updated to use programs.git.settings in nixpkgs-unstable
     };
 
